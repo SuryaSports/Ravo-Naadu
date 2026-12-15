@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080707">
+  <meta name="theme-color" content="#08090b">
   <meta name="description" content="Join the Ravi Naidu cricket channel on Telegram.">
   <meta property="og:title" content="Ravi Naidu">
   <meta property="og:description" content="Join the cricket channel on Telegram.">
@@ -28,123 +28,97 @@
   src="https://www.facebook.com/tr?id=1019882934014962&ev=PageView&noscript=1"
   /></noscript>
   <!-- End Meta Pixel Code -->
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@800&text=RAVINDUravindu&display=swap">
   <style>
     :root {
       color-scheme: dark;
-      --pitch: #080707;
-      --gold: #e3ac3c;
-      --cream: #f7efdf;
-      --ash: #b5aea3;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      background: var(--pitch);
-      color: var(--cream);
+      --gold: #f4d34f;
+      background: #08090b;
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
     }
     * { box-sizing: border-box; }
-    html { overflow-x: hidden; }
     body {
-      position: relative;
-      isolation: isolate;
       display: grid;
       place-items: center;
       min-height: 100vh;
       min-height: 100svh;
       margin: 0;
-      overflow: hidden;
-      overflow: clip;
-      background: radial-gradient(75% 40% at 50% 100%, #4a0d1080, transparent), var(--pitch);
+      padding: 1.25rem 1rem;
+      background:
+        radial-gradient(ellipse at 50% 5%, #ddbe312b, transparent 42%),
+        linear-gradient(145deg, #171717, #08090b 58%, #17140a);
     }
-    main {
-      width: min(100% - 2.5rem, 26rem);
-      padding-block: 1rem 1.75rem;
+    .card {
+      width: min(100%, 27rem);
+      padding: 1.9rem 1.5rem 1.75rem;
+      border: 1px solid #ffffff1f;
+      border-radius: 1.6rem;
+      background: linear-gradient(160deg, #ffffff17, #ffffff09);
+      box-shadow: 0 1.5rem 5rem #0000008c;
       text-align: center;
     }
-    .emblem { position: relative; width: clamp(13rem, 43svh, 22rem); max-width: 100%; margin: 0 auto -.25rem; }
-    /* The gold swing arc from the logo, carried on behind it. Placed from the emblem's bottom, so it never reaches the text. */
-    .emblem::before {
-      content: "";
-      position: absolute;
-      z-index: -1;
-      bottom: 27%;
-      left: 50%;
-      width: 64rem;
-      height: 17rem;
-      border-bottom: 5px solid var(--gold);
+    .emblem {
+      width: min(72vw, 40svh, 17rem);
+      margin: 0 auto 1.4rem;
+      padding: 5px;
       border-radius: 50%;
-      transform: translateX(-50%) rotate(-9deg);
-      filter: drop-shadow(0 0 10px #e3ac3c90);
-      -webkit-mask: linear-gradient(90deg, transparent 8%, #000 32% 60%, transparent 88%);
-      mask: linear-gradient(90deg, transparent 8%, #000 32% 60%, transparent 88%);
+      background: linear-gradient(135deg, #fff1a5, #d8b52a 48%, #705a13);
+      box-shadow: 0 .6rem 2.5rem #dab52a2e;
     }
-    /* Fade the photo's black corners into the page. */
-    .emblem img {
-      display: block;
-      width: 100%;
-      height: auto;
-      -webkit-mask: radial-gradient(closest-side, #000 88%, transparent);
-      mask: radial-gradient(closest-side, #000 88%, transparent);
-    }
-    h1 {
-      margin: 0 0 .6rem;
-      font-family: "Saira Condensed", "Arial Narrow", Impact, sans-serif;
-      font-size: clamp(3.3rem, 18vw, 4.9rem);
-      font-weight: 800;
-      line-height: 1;
+    .emblem img { display: block; width: 100%; height: auto; border-radius: 50%; }
+    .label {
+      display: inline-block;
+      margin: 0;
+      padding: .45rem .8rem;
+      border: 1px solid #f4d75c40;
+      border-radius: 2rem;
+      background: #f4d75c1a;
+      color: #f4d75c;
+      font-size: .7rem;
+      font-weight: 700;
+      letter-spacing: .12em;
       text-transform: uppercase;
       white-space: nowrap;
-      transform: skewX(-9deg);
     }
-    h1 span { background: linear-gradient(#ffe39a 18%, #e3ac3c 52%, #a8701a 85%); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    h1 span + span { background-image: linear-gradient(#fff 18%, #c9cbd0 52%, #85888f 85%); }
-    .lead { margin: 0 0 1.4rem; font-size: 1.1rem; line-height: 1.5; text-wrap: balance; }
-    /* Red leather with two rows of seam stitching. */
+    h1 { margin: 1rem 0 .6rem; font-size: clamp(2rem, 10vw, 2.7rem); line-height: 1.05; letter-spacing: -.02em; text-transform: uppercase; }
+    h1 span { color: var(--gold); }
+    .lead { max-width: 20rem; margin: 0 auto 1.5rem; color: #c9c9c9; font-size: 1rem; line-height: 1.6; text-wrap: balance; }
     .join {
-      position: relative;
       display: flex;
       align-items: center;
       justify-content: center;
       gap: .7rem;
-      min-height: 4.4rem;
-      padding: 1rem 1.25rem;
-      border-radius: 2.2rem;
-      background: radial-gradient(90% 130% at 35% 0%, #d42a2f, #a3131a 70%);
-      color: #fff;
-      font-size: 1.25rem;
-      font-weight: 750;
+      min-height: 3.75rem;
+      padding: .9rem 1.25rem;
+      border-radius: .9rem;
+      background: linear-gradient(135deg, #ffe77a, #e7bd24);
+      color: #171300;
+      font-size: 1.1rem;
+      font-weight: 800;
       text-decoration: none;
-      box-shadow: 0 .8rem 2.2rem #c01d2459;
-      transition: filter .15s, transform .15s;
+      box-shadow: 0 .55rem 1.6rem #e7bd2438;
+      transition: transform .18s, filter .18s;
     }
-    .join::before, .join::after {
-      content: "";
-      position: absolute;
-      inset-inline: 2rem;
-      height: 3px;
-      background: repeating-linear-gradient(90deg, #f7d9a8b0 0 7px, transparent 7px 13px);
-    }
-    .join::before { top: .5rem; }
-    .join::after { bottom: .5rem; }
-    .join:hover { filter: brightness(1.1); }
-    .join:active { transform: scale(.98); }
-    .join:focus-visible { outline: 3px solid var(--cream); outline-offset: 4px; }
-    .join svg { width: 1.6rem; height: 1.6rem; flex: none; }
-    .hint { margin: 1rem 0 0; font-size: .95rem; line-height: 1.5; text-wrap: balance; }
-    .note { margin: .9rem 0 0; color: var(--ash); font-size: .8rem; line-height: 1.5; }
+    .join:hover { transform: translateY(-2px); filter: brightness(1.06); }
+    .join:active { transform: none; }
+    .join:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+    .join svg { width: 1.5rem; height: 1.5rem; flex: none; }
+    .note { margin: 1rem 0 0; color: #a0a0a0; font-size: .8rem; line-height: 1.5; }
+    @media (max-width: 22rem) { .card { padding-inline: 1.1rem; } .label { letter-spacing: .06em; } }
     @media (prefers-reduced-motion: reduce) { .join { transition: none; } }
   </style>
 </head>
 <body>
-  <main>
+  <main class="card">
     <div class="emblem"><img src="logo.jpg" width="320" height="320" alt="Ravi Naidu Cricket channel logo"></div>
-    <h1><span>Ravi</span> <span>Naidu</span></h1>
-    <p class="lead">The cricket channel is on Telegram. Join to see every new post.</p>
+    <p class="label">Official Telegram Channel</p>
+    <h1>Ravi <span>Naidu</span></h1>
+    <p class="lead">Join the channel and stay connected. Tap below to become a member.</p>
     <a class="join" href="https://t.me/+hdf0Ydun0yY0NDc1">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.5c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.2l-4.8-1.5c-1.1-.3-1.1-1 .2-1.6L20.4 2.9c.9-.3 1.7.2 1.5 1.4z"/></svg>
-      Join the channel
+      SUBSCRIBE NOW
     </a>
-    <p class="hint">Telegram will open. Tap Join there to get in.</p>
-    <p class="note">18+ only.</p>
+    <p class="note">You’ll be redirected to Telegram. 18+ only.</p>
   </main>
   <script>
   // Leaving straight away cancels Meta's Subscribe request, so open Telegram 0.6s after the click.
